@@ -29,17 +29,17 @@ I enjoy diving into projects that span different domains:
 ## Featured Projects
 
 - **[llm-server](https://github.com/Chippppy/llm-server)** - Runs local AI models with llama.cpp and switches between them from the command line, a desktop window or Waybar. Rust.
-- **[MCP Security Gateway](https://github.com/Chippppy/mcp-security-gateway)** - Sits between an AI assistant and its tools, checks every tool call against a list of what's allowed, and logs what it blocks. TypeScript. [Write-up](https://harrychipman.com/posts/McpSecurityGateway-Post.html)
-- **[Prompt Injection Lab](https://github.com/Chippppy/prompt-injection-lab)** - Hides instructions in documents and web pages, then tests whether local AI models follow them and which defences help. Python. [Write-up](https://harrychipman.com/posts/PromptInjectionLab-Post.html)
+- **[Local Inference Benchmark Suite](https://github.com/Chippppy/local-inference-benchmark-suite)** - Measures what makes AI models run faster on one graphics card, and checks whether the answers get worse. Python, llama.cpp. [Write-up](https://harrychipman.com/posts/LocalInferenceBenchmark-Post.html)
+- **[RAG Evaluation](https://github.com/Chippppy/rag-real-evaluation)** - Improves document search one change at a time and measures which changes helped. Python, Postgres. [Write-up](https://harrychipman.com/posts/RagEvaluation-Post.html)
 
 ---
 
 ## More Projects
 
 ### AI and AI Security
-- **[Local Inference Benchmark Suite](https://github.com/Chippppy/local-inference-benchmark-suite)** - Measures what makes AI models run faster on one graphics card, and checks whether the answers get worse. Python, llama.cpp. [Write-up](https://harrychipman.com/posts/LocalInferenceBenchmark-Post.html)
+- **[MCP Security Gateway](https://github.com/Chippppy/mcp-security-gateway)** - Sits between an AI assistant and its tools, checks every tool call against a list of what's allowed, and logs what it blocks. TypeScript. [Write-up](https://harrychipman.com/posts/McpSecurityGateway-Post.html)
+- **[Prompt Injection Lab](https://github.com/Chippppy/prompt-injection-lab)** - Hides instructions in documents and web pages, then tests whether local AI models follow them and which defences help. Python. [Write-up](https://harrychipman.com/posts/PromptInjectionLab-Post.html)
 - **[Agent Evaluation Harness](https://github.com/Chippppy/agent-evaluation-harness)** - Gives local models the same tool-using tasks and tests whether picking a model per task beats using one model. Python. [Write-up](https://harrychipman.com/posts/AgentEvaluation-Post.html)
-- **[RAG Evaluation](https://github.com/Chippppy/rag-real-evaluation)** - Improves document search one change at a time and measures which changes helped. Python, Postgres. [Write-up](https://harrychipman.com/posts/RagEvaluation-Post.html)
 
 ### Security & Backend
 - **AuthSecurity** - Django REST Framework backend with secure authentication, email validation, session management, and 2FA (TOTP)
